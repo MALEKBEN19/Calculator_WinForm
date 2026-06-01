@@ -81,7 +81,7 @@
             this.txbScreen.BackColor = System.Drawing.SystemColors.ControlText;
             this.txbScreen.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.txbScreen.Font = new System.Drawing.Font("Microsoft Sans Serif", 48F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txbScreen.ForeColor = System.Drawing.SystemColors.Window;
+            this.txbScreen.ForeColor = System.Drawing.Color.White;
             this.txbScreen.Location = new System.Drawing.Point(0, 1);
             this.txbScreen.Multiline = true;
             this.txbScreen.Name = "txbScreen";

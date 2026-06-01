@@ -137,9 +137,10 @@ namespace Calaculator
                         else
                         {
                             txbScreen.Text = "Error";
+                            return;
                         }
+                        break;
 
-                        return;
                 }
 
 
