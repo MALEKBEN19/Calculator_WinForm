@@ -88,7 +88,7 @@ namespace Calaculator
 
         private void btnMultiplication_Click(object sender, EventArgs e)
         {
-            InsertAnOperator('x');
+            InsertAnOperator('*');
         }
 
         private void btnSubtraction_Click(object sender, EventArgs e)
